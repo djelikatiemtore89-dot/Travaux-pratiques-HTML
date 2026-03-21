@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP3 - L'Aura Bio</title>
+    <style>
+        /* Style global */
+        body { font-family: sans-serif; margin: 0; padding: 0; background-color: #fcfcfc; }
+        
+        /* Menu de navigation */
+        .menu {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            background-color: #FAF0E6;
+            padding: 15px;
+            margin: 0;
+            border-bottom: 2px solid #8B4513;
+        }
+        .menu li { margin: 0 15px; }
+        .menu a { text-decoration: none; color: #4B2C20; font-weight: bold; }
+
+        h1 { text-align: center; color: #4B2C20; padding: 20px; }
+        
+        h2 { 
+            font-style: italic;
+            text-align: center;
+            background: #F5F5DC;
+            padding: 10px;
+            color: #2471a3;
+        }
+
+        /* Les cartes de produits */
+        .flex-container {
+            display: flex; 
+            justify-content: center; 
+            flex-wrap: wrap; 
+            gap: 30px; 
+            padding: 20px;
+        }
+
+        article {
+            background-color: #ffffff;
+            border: 1px solid #FAF0E6;
+            border-radius: 10px;
+            padding: 20px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(75, 44, 32, 0.1);
+        }
+
+        blockquote {
+            border-left: 5px solid #2471a3;
+            padding-left: 20px;
+            margin: 20px auto;
+            max-width: 600px;
+            background: #fff;
+            padding: 15px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="TP3.html">Accueil</a></li>
+            <li><a href="about.html">Notre Histoire</a></li>
+            <li><a href="services.html">Produits & Soins</a></li>
+            <li><a href="gallery.html">Galerie Bio</a></li>
+            <li><a href="contact.html">Conseil Expert</a></li>
+        </ul>
+    </nav>
+
+    <h1>TRAVAUX PRATIQUES N<sup>o</sup>3</h1>
+    <h2>L'Aura Bio</h2>
+
+    <main>
+        <section id="hero-video">
+            <video autoplay muted loop playsinline style="width: 100%; max-height: 400px; object-fit: cover;">
+                <source src="video.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture de vidéos.
+            </video>
+        </section>
+
+        <section id="services" style="padding: 40px 0;">
+            <h2>Nos Univers</h2>
+            <div class="flex-container">
+                <article>
+                    <h3>Soins Visage</h3>
+                    <p>Retrouvez une peau saine et lumineuse grâce à nos actifs naturels.</p>
+                </article>
+                <article>
+                    <h3>Soins Corps</h3>
+                    <p>Le bien-être absolu avec nos beurres de karité et gommages bio.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="temoignages" style="background: #f9f9f9; padding: 40px 20px;">
+            <h2>Témoignages</h2>
+            <blockquote>
+                <p>"Le meilleur sérum que j'ai testé jusqu'ici !"</p>
+                <cite>— Sarah J.</cite>
+            </blockquote>
+            <blockquote>
+                <p>"J'adore les produits d'Aura bio !"</p>
+                <cite>— Kim K.</cite>
+            </blockquote>
+        </section>
+    </main>
+
+</body>
+</html>

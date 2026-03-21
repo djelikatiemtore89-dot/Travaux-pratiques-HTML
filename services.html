@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Services - L'Aura Bio</title>
+    <style>
+        /* Style Global */
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; background-color: #fdfcfb; color: #4B2C20; }
+        
+        /* Menu (Identique aux autres pages) */
+        .menu {
+            display: flex; justify-content: center; list-style: none;
+            background-color: #FAF0E6; padding: 20px; margin: 0; border-bottom: 2px solid #8B4513;
+        }
+        .menu li { margin: 0 20px; }
+        .menu a { text-decoration: none; color: #4B2C20; font-weight: bold; }
+
+        /* Conteneur des Services */
+        .services-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        h1 { text-align: center; font-style: italic; color: #8B4513; margin-bottom: 40px; }
+
+        /* Style de l'Accordéon (Details/Summary) */
+        details {
+            background: white;
+            margin-bottom: 15px;
+            border: 1px solid #FAF0E6;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: 0.3s;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        summary {
+            padding: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            background-color: #ffffff;
+            list-style: none; /* Enlève la petite flèche par défaut sur certains navigateurs */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Ajoute un petit "+" à droite */
+        summary::after {
+            content: "+";
+            color: #8B4513;
+            font-size: 1.5em;
+        }
+
+        /* Change le "+" en "-" quand c'est ouvert */
+        details[open] summary::after {
+            content: "-";
+        }
+
+        details[open] {
+            border-color: #8B4513;
+        }
+
+        .details-content {
+            padding: 0 20px 20px 20px;
+            line-height: 1.6;
+            color: #666;
+            border-top: 1px solid #FAF0E6;
+        }
+
+        .price {
+            display: inline-block;
+            margin-top: 10px;
+            color: #8B4513;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="TP3.html">Accueil</a></li>
+            <li><a href="about.html">Notre Histoire</a></li>
+            <li><a href="services.html">Produits & Soins</a></li>
+            <li><a href="gallery.html">Galerie Bio</a></li>
+            <li><a href="contact.html">Conseil Expert</a></li>
+        </ul>
+    </nav>
+
+    <div class="services-container">
+        <h1>Nos Soins en Institut</h1>
+
+        <details>
+            <summary>Soin Visage "Éclat Boréal"</summary>
+            <div class="details-content">
+                <p>Un soin complet de 45 minutes utilisant nos sérums à base de plantes rares. Nettoyage profond, gommage doux et massage relaxant aux pierres de jade.</p>
+                <span class="price">Tarif : 55€</span>
+            </div>
+        </details>
+
+        <details>
+            <summary>Rituel Corps "Douceur de Karité"</summary>
+            <div class="details-content">
+                <p>Un enveloppement nourrissant au beurre de karité bio suivi d'un modelage relaxant pour une peau hydratée et un esprit apaisé.</p>
+                <span class="price">Tarif : 75€</span>
+            </div>
+        </details>
+
+        <details>
+            <summary>Diagnostic de Peau Personnalisé</summary>
+            <div class="details-content">
+                <p>Rencontrez nos expertes pour une analyse complète de votre épiderme et repartez avec une routine de soins 100% adaptée à vos besoins.</p>
+                <span class="price">Tarif : Offert dès 30€ d'achat</span>
+            </div>
+        </details>
+
+    </div>
+
+</body>
+</html>

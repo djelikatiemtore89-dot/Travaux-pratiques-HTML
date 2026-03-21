@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - L'Aura Bio</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; background-color: #fdfcfb; color: #4B2C20; }
+        
+        /* Menu identique aux autres pages */
+        .menu {
+            display: flex; justify-content: center; list-style: none;
+            background-color: #FAF0E6; padding: 20px; margin: 0; border-bottom: 2px solid #8B4513;
+        }
+        .menu li { margin: 0 20px; }
+        .menu a { text-decoration: none; color: #4B2C20; font-weight: bold; }
+
+        h1 { text-align: center; color: #8B4513; margin: 40px 0; font-style: italic; }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            max-width: 1100px;
+            margin: 0 auto 50px auto;
+            padding: 0 20px;
+        }
+
+        /* Style du Formulaire */
+        form {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 1px solid #FAF0E6;
+        }
+
+        .form-group { margin-bottom: 20px; }
+        
+        label { display: block; margin-bottom: 8px; font-weight: bold; color: #8B4513; }
+        
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box; /* Très important pour le responsive ! */
+        }
+
+        button {
+            background-color: #8B4513;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        button:hover { background-color: #4B2C20; }
+
+        /* Infos de Contact et Carte */
+        .infos-contact { line-height: 1.8; }
+        .map-frame {
+            width: 100%;
+            height: 300px;
+            border-radius: 12px;
+            border: 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="TP3.html">Accueil</a></li>
+            <li><a href="about.html">Notre Histoire</a></li>
+            <li><a href="services.html">Produits & Soins</a></li>
+            <li><a href="gallery.html">Galerie Bio</a></li>
+            <li><a href="contact.html">Conseil Expert</a></li>
+        </ul>
+    </nav>
+
+    <h1>Contactez nos Experts</h1>
+
+    <div class="contact-container">
+        
+        <section>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nom">Nom Complet</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Professionnel</label>
+                    <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="sujet">Sujet de votre demande</label>
+                    <select id="sujet" name="sujet">
+                        <option value="conseil">Conseil Beauté</option>
+                        <option value="rdv">Prendre Rendez-vous</option>
+                        <option value="pro">Partenariat Professionnel</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Votre Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Comment pouvons-nous vous aider ?"></textarea>
+                </div>
+
+                <button type="submit">Envoyer ma demande</button>
+            </form>
+        </section>
+
+        <section class="infos-contact">
+            <h2>L'Aura Bio - Siège Social</h2>
+            <p>
+                📍 12 rue de l'Herboristerie, 75001 Paris<br>
+                📞 +33 1 23 45 67 89<br>
+                📧 Entreprisecosm@laurabio.com
+            </p>
+            <h3>Horaires d'ouverture</h3>
+            <p>Lundi - Samedi : 10h00 - 19h00<br>Dimanche : Fermé</p>
+
+            <iframe class="map-frame" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.34131!3d48.8584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1f06e2b70f%3A0x40b82c3688c9460!2sParis!5e0!3m2!1sfr!2sfr!4v1620000000000" 
+                allowfullscreen="" loading="lazy">
+            </iframe>
+        </section>
+
+    </div>
+
+</body>
+</html>

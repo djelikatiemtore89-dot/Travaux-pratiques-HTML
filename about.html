@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos - L'Aura Bio</title>
+    <style>
+        /* Style Global */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #fdfcfb; color: #4B2C20; }
+        
+        /* Menu de Navigation */
+        .menu {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            background-color: #FAF0E6; /* Marron très clair */
+            padding: 20px;
+            margin: 0;
+            border-bottom: 2px solid #8B4513;
+        }
+        .menu li { margin: 0 20px; }
+        .menu a { text-decoration: none; color: #4B2C20; font-weight: bold; transition: 0.3s; }
+        .menu a:hover { color: #8B4513; font-style: italic; }
+
+        /* Section Histoire */
+        .histoire {
+            padding: 60px 10%;
+            text-align: center;
+            background-color: #ffffff;
+        }
+        .histoire h1 { font-style: italic; font-size: 2.5em; color: #8B4513; }
+        .histoire p { line-height: 1.8; max-width: 800px; margin: 20px auto; font-size: 1.1em; color: #555; }
+
+        /* Section Équipe */
+        .equipe-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 50px;
+            padding: 40px 20px;
+            background-color: #F5F5DC; /* Beige */
+        }
+
+        figure {
+            margin: 0;
+            text-align: center;
+            width: 250px;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        figure img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Image en cercle */
+            object-fit: cover;
+            border: 4px solid #FAF0E6;
+        }
+
+        figcaption {
+            margin-top: 15px;
+            font-style: italic;
+        }
+
+        figcaption strong {
+            display: block;
+            color: #8B4513;
+            font-size: 1.2em;
+            font-style: normal;
+            margin-bottom: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9em;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="TP3.html">Accueil</a></li>
+            <li><a href="about.html">Notre Histoire</a></li>
+            <li><a href="services.html">Produits & Soins</a></li>
+            <li><a href="gallery.html">Galerie Bio</a></li>
+            <li><a href="contact.html">Conseil Expert</a></li>
+        </ul>
+    </nav>
+
+    <section class="histoire">
+        <h1>L'Aura Bio : Pureté & Nature</h1>
+        <p>
+            Depuis 2024, <strong>L'Aura Bio</strong> s'engage à sublimer votre peau avec des ingrédients 
+            puisés directement dans la nature. Nous croyons que chaque plante a un secret à partager. 
+            Nos formules sont conçues sans produits chimiques, pour respecter votre corps et l'environnement.
+        </p>
+    </section>
+
+    <h2 style="text-align: center; margin-top: 40px;">Notre Équipe d'Experts</h2>
+    
+    <div class="equipe-container">
+        
+        <figure>
+            <img src="https://images.pexels.com/photos/1181712/pexels-photo-1181712.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Léa">
+            <figcaption>
+                <strong>Léa Martinet</strong>
+                Fondatrice & Visionnaire
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://images.pexels.com/photos/3912953/pexels-photo-3912953.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Marc">
+            <figcaption>
+                <strong>Marc Leroy</strong>
+                Expert en Cosmétologie Verte
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="https://images.pexels.com/photos/3184405/pexels-photo-3184405.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Sarah">
+            <figcaption>
+                <strong>Sarah Benel</strong>
+                Responsable Qualité Bio
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <footer>
+        &copy; 2026 L'Aura Bio - Tous droits réservés.
+    </footer>
+
+</body>
+</html>
