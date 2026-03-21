@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>TP2</title>
+    <style>
+        fieldset {
+            border: 2px solid #2980b9; /* Bleu un peu plus sombre pour le contraste */
+            border-radius: 10px;       
+            margin-bottom: 30px;      
+            padding: 20px;            
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05); 
+            background-color: #ffffff;
+        }
+        h1, h2 {
+            text-align: center;
+            color: #2471a3; /* Bleu plus foncé (Contraste validé) */
+        }
+        legend {
+            font-weight: bold;
+            color: #2471a3; /* Bleu plus foncé pour la lisibilité */
+            padding: 0 10px;
+        }
+        label {
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #1a1a1a; /* Noir plus profond pour le contraste */
+        }
+        /* Correction du contraste du texte indicatif (placeholder) */
+        textarea::placeholder, input::placeholder {
+            color: #595959 !important;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>TRAVAUX PRATIQUES N<sup>o</sup>2</h1>
+        </header>
+          
+        <form action="#" method="POST" enctype="multipart/form-data">
+        <main>
+           <h2>Formulaire d'inscription</h2>
+  
+        <fieldset>
+            <legend>Informations Personnelles</legend>
+            
+            <label for="nom">Nom <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span>:</label><br>
+            <input type="text" id="nom" name="nom" required><br><br>
+            
+            <label for="Prénom">Prénom <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span>:</label><br>
+            <input type="text" id="Prénom" name="Prénom" required><br><br>
+            
+            <label for="email">Email <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span>:</label><br>
+            <input type="email" id="email" name="email" placeholder="exemple@gmail.com" required><br><br>
+
+            <label for="tel">Téléphone <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span>:</label><br>
+            <input type="tel" id="tel" name="tel" pattern="0[1-9][0-9].{7}" placeholder="ex:0634564523" title="Veuillez entrer un numéro de 10 chiffres commençant par 0" required><br><br>
+            
+            <label for="naissance">Date de naissance <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span>:</label><br>
+            <input type="date" id="naissance" name="naissance" max="2008-03-19" required><br><br>
+            
+            <label for="pwd">Mot de passe <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span>:</label><br>
+            <input type="password" pattern="(?=.*\d)(?=.*[A-Z]).{8,}" id="pwd" name="password" required><br>
+            
+            <label for="confirm_pwd">Confirmer le mot de passe <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span>:</label><br>
+            <input type="password" id="confirm_pwd" name="confirm_password" pattern="(?=.*\d)(?=.*[A-Z]).{8,}" required><br><br>
+        </fieldset>
+        
+        <fieldset> 
+            <legend>Informations Supplémentaires</legend>
+            
+            <label for="choix-pays">Sélectionnez votre Pays <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span>:</label><br>
+            <input type="text" list="pays-list" id="choix-pays" name="choix-pays" placeholder="Recherchez votre pays" required>
+            <datalist id="pays-list">
+                <option value="Afrique du Sud">
+                <option value="Algérie">
+                <option value="Angola">
+                <option value="Bénin">
+                <option value="Burkina Faso">
+                <option value="Cameroun">
+                <option value="Côte d'Ivoire">
+                <option value="Égypte">
+                <option value="Gabon">
+                <option value="Guinée">
+                <option value="Madagascar">
+                <option value="Mali">
+                <option value="Maroc">
+                <option value="Maurice">
+                <option value="Mauritanie">
+                <option value="Niger">
+                <option value="Nigéria">
+                <option value="République Démocratique du Congo">
+                <option value="Sénégal">
+                <option value="Tchad">
+                <option value="Togo">
+                <option value="Tunisie">
+                <option value="Allemagne">
+                <option value="Belgique">
+                <option value="Espagne">
+                <option value="France">
+                <option value="Italie">
+                <option value="Luxembourg">
+                <option value="Pays-Bas">
+                <option value="Portugal">
+                <option value="Royaume-Uni">
+                <option value="Suisse">
+                <option value="Canada">
+                <option value="États-Unis">
+                <option value="Turquie">
+                </datalist><br><br>
+
+            <strong>Genre <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span></strong><br>
+            <input type="radio" id="homme" name="genre" value="homme" required>
+            <label for="homme">Homme</label><br>
+            <input type="radio" id="femme" name="genre" value="femme" required>
+            <label for="femme">Femme</label><br><br>
+
+            <strong style="display: block; margin-bottom: 10px;">
+                Vos Centres d'intérêt <span style="color:#b00020; font-weight: bold; margin-left:2px">*</span> :
+            </strong>
+
+            <div style="margin-bottom: 10px; padding-left: 15px;">
+                <input type="checkbox" id="sport" name="hobbies" value="sport">
+                <label for="sport">Sport et Fitness</label><br>
+                </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Biographie <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span></legend>
+            <label for="bio">À propos de moi</label>
+            <textarea id="bio" name="bio" rows="5" maxlength="1000" style="width:100%; box-sizing:border-box; padding:12px; border: 3px solid black;" placeholder="Présentez-vous en 5 lignes" required></textarea><br><br>
+            <label for="image">Charger une image</label>
+            <input type="file" name="photo" accept="image/*" id="image" required>
+        </fieldset><br>
+    </main>
+    <footer>
+        <input type="checkbox" id="cgu" name="cgu" required>
+        <label for="cgu">
+            J'accepte les Conditions Générales d'Utilisation <span style="color:#b00020; font-weight: bold;margin-left:2px">*</span>
+        </label><br>
+        <button type="submit" style="padding: 10px 20px; cursor: pointer;">Valider mon inscription</button>
+    </footer>
+    </form>          
+</body>
+</html>
